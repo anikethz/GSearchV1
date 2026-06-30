@@ -1,0 +1,35 @@
+[
+  {
+    "id": "cbef4213-df9a-4f6a-9fe7-a88c3c3f408f",
+    "query": "Global EV market trends today",
+    "summary": "Current trends in the global electric vehicle (EV) market show a mix of continued sales growth, varying forecasts on market size, and signs of market deceleration.\n\n**Market Growth and Sales**\n*   **Sales Volume:** Global EV sales have experienced significant growth, with a 20% increase in 2024 and a 35% growth rate in Q1 2025 compared to the same period the previous year [5]. Passenger EV sales are expected to reach 23.3 million in 2026 [4], while another source estimates 2026 sales at 22.7 million [2].\n*   **Market Deceleration:** Despite rising sales, some indicators suggest that the rate of global EV growth is slowing as incentives decline [2]. Regulatory changes are also contributing to divergent trajectories across different markets [4].\n\n**Market Valuation Forecasts**\nProjections for the total value of the EV market vary significantly by source:\n*   One forecast estimates the market size at $1.03 trillion in 2026, reaching $2.19 trillion by 2034 [1].\n*   Another report values the market at $1.6 trillion in 2025, projecting growth from $2.4 trillion in 2026 to $12.6 trillion by 2033 [3].\n\nAs of 2026, the EV market share is forecast to reach 24.7% [2].",
+    "citations": [
+      {
+        "id": 1,
+        "title": "Electric Vehicle Market Size, Share & Global Analysis, 2034",
+        "url": "https://www.fortunebusinessinsights.com/industry-reports/electric-vehicle-market-101678"
+      },
+      {
+        "id": 2,
+        "title": "EV Volumes - 2026 EV Statistics, Sales & Market Forecasts",
+        "url": "https://ev-volumes.com"
+      },
+      {
+        "id": 3,
+        "title": "Electric Vehicle Market Size And Share Report, 2026-2033",
+        "url": "https://www.grandviewresearch.com/industry-analysis/electric-vehicles-ev-market"
+      },
+      {
+        "id": 4,
+        "title": "Electric Vehicle Outlook 2026 - BloombergNEF",
+        "url": "https://about.bnef.com/insights/clean-transport/electric-vehicle-outlook"
+      },
+      {
+        "id": 5,
+        "title": "What is the Electric Vehicle (EV) Boom? | J.P. Morgan",
+        "url": "https://www.jpmorgan.com/insights/investing/investment-trends/what-is-the-electric-vehicle-boom"
+      }
+    ],
+    "timestamp": "2026-06-30T17:13:04.656533+00:00"
+  }
+]
